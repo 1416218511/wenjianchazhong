@@ -1,6 +1,22 @@
 # 文件查重工具（File Dedup Tool）
 
+[![Release](https://img.shields.io/github/v/release/1416218511/wenjianchazhong?label=release&color=175E70)](https://github.com/1416218511/wenjianchazhong/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/1416218511/wenjianchazhong/total?label=downloads&color=175E70)](https://github.com/1416218511/wenjianchazhong/releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-175E70)](https://github.com/1416218511/wenjianchazhong/releases/latest)
+[![License](https://img.shields.io/badge/license-see%20LICENSE-5A7683)](LICENSE)
+
 一个免安装的 Windows 单文件查重工具：双击 exe 就能用，不需要安装，也不需要额外运行时（Windows 自带的 .NET Framework 4.x 即可）。
+
+## 下载
+
+到 [**Releases**](https://github.com/1416218511/wenjianchazhong/releases/latest) 页面下载：
+
+| 文件 | 说明 |
+| --- | --- |
+| `FileDedupTool-1.5.exe` | 成品（368,640 字节 = 仓库根目录的 `文件查重工具（醉清风影视）.exe`），双击即用 |
+| `FileDedupTool-1.5-src.zip` | 源码快照：src + build.ps1 + 截图 + LOGO方案 + 文档，解压即可编译 |
+
+不想进 Releases 的话，也可以直接在仓库根目录点 `文件查重工具（醉清风影视）.exe` → Download。
 
 按**文件内容**判断重复，不看文件名、不看后缀；支持相似照片识别，并把每个副本的完整路径列出来，按需删除到回收站或永久删除。
 
